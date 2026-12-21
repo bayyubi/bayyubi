@@ -3,5 +3,5 @@
 </p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&timezone=UTC%2B7&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Streak" /></a>
+  <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Streak" />
 </div>
