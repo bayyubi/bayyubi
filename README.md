@@ -3,8 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D&card_width=440&card_height=150" alt="GitHub Streak" />
-
+  <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D&card_width=600&card_height=150" alt="GitHub Streak" />
 </div>
 
 <div align="center">
