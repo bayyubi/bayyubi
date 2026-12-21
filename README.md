@@ -5,5 +5,5 @@
 <div align="center">
   <img height="185" width="250" src="https://media.giphy.com/media/iY2R47s5NOkYxeh916/giphy.gif"/>
   <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D&card_width=450" alt="GitHub Streak" />
-  <img height="185" width="250" src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D&card_width=450&card_height=150" />
+  <img height="185" width="250" src="https://giphy.com/gifs/redbullracing-f1-red-bull-racing-UzvlLpSulVBn7ZIucS" />
 </div>
