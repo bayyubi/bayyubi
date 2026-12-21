@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img height="195" src="https://media.giphy.com/media/iY2R47s5NOkYxeh916/giphy.gif"/>
+  <img height="195" width="300" src="https://media.giphy.com/media/iY2R47s5NOkYxeh916/giphy.gif"/>
   <img src="https://streak-stats.demolab.com?user=bayyubi&theme=blue-navy&border_radius=&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Streak" />
   <img height="195" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2o4aDFrendrZnhtNmpvYm5qa2ZtaHlraWQ1aXgwcmp1ZnlycmNubiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UzvlLpSulVBn7ZIucS/giphy.gif" />
 </div>
